@@ -1,0 +1,40 @@
+name: PathGame
+
+options:
+  bundleIdPrefix: com.lolfat3
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  PathGame:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: PathGame
+    settings:
+      base:
+        PRODUCT_NAME: PathGame
+        PRODUCT_BUNDLE_IDENTIFIER: com.lolfat3.pathgame
+        INFOPLIST_FILE: PathGame/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_BITCODE: NO
+
+schemes:
+  PathGame:
+    build:
+      targets:
+        PathGame: all
+    run:
+      config: Debug
+    archive:
+      config: Release
